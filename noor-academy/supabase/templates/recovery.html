@@ -1,0 +1,15 @@
+{{ if eq .Data.locale "en" }}
+<div dir="ltr" style="font-family:'Century Gothic',Arial,sans-serif;color:#2F3E4E;line-height:1.7">
+  <h2 style="color:#2F3E4E">Reset your password</h2>
+  <p>Use the button below to set a new password for your Noor Arabic Academy account.</p>
+  <p><a href="{{ .SiteURL }}/en/auth/confirm?token_hash={{ .TokenHash }}&type=recovery" style="display:inline-block;background:#9A5530;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">Set a new password</a></p>
+  <p style="color:#5B6B7A;font-size:13px">If you didn't ask for this, you can ignore this email.</p>
+</div>
+{{ else }}
+<div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;color:#2F3E4E;line-height:1.8;text-align:right">
+  <h2 style="color:#2F3E4E">استعادة كلمة المرور</h2>
+  <p>اضغط الزر التالي لتعيين كلمة مرور جديدة لحسابك في أكاديمية نور العربية.</p>
+  <p><a href="{{ .SiteURL }}/ar/auth/confirm?token_hash={{ .TokenHash }}&type=recovery" style="display:inline-block;background:#9A5530;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">تعيين كلمة مرور جديدة</a></p>
+  <p style="color:#5B6B7A;font-size:13px">إذا لم تطلب ذلك، يمكنك تجاهل هذه الرسالة.</p>
+</div>
+{{ end }}
