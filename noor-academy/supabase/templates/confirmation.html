@@ -1,0 +1,15 @@
+{{ if eq .Data.locale "en" }}
+<div dir="ltr" style="font-family:'Century Gothic',Arial,sans-serif;color:#2F3E4E;line-height:1.7">
+  <h2 style="color:#2F3E4E">Welcome to Noor Arabic Academy</h2>
+  <p>Please confirm your email to activate your account.</p>
+  <p><a href="{{ .SiteURL }}/en/auth/confirm?token_hash={{ .TokenHash }}&type=email&next=/en/account" style="display:inline-block;background:#9A5530;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">Confirm my email</a></p>
+  <p style="color:#5B6B7A;font-size:13px">If you didn't create this account, you can ignore this email.</p>
+</div>
+{{ else }}
+<div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;color:#2F3E4E;line-height:1.8;text-align:right">
+  <h2 style="color:#2F3E4E">مرحبًا بك في أكاديمية نور العربية</h2>
+  <p>يُرجى تأكيد بريدك الإلكتروني لتفعيل حسابك.</p>
+  <p><a href="{{ .SiteURL }}/ar/auth/confirm?token_hash={{ .TokenHash }}&type=email&next=/ar/account" style="display:inline-block;background:#9A5530;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">تأكيد البريد الإلكتروني</a></p>
+  <p style="color:#5B6B7A;font-size:13px">إذا لم تُنشئ هذا الحساب، يمكنك تجاهل هذه الرسالة.</p>
+</div>
+{{ end }}
